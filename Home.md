@@ -25,7 +25,42 @@
   </tr>
 </table>
 
-<img src="https://github.com/user-attachments/assets/4a949cd7-e63f-4c4a-bb5c-b85c8e3f6551" alt="Gamble Shop" width="50%"/>
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/4a949cd7-e63f-4c4a-bb5c-b85c8e3f6551" alt="Gamble Shop" width="50%"/>
+  <br/>Gamble/Random Item Shops!
+  <br/>
+</div>
+
+## Display Types
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/3095bd19-cfd1-47f8-8e5c-36be324c1a28" alt="Item Display" width="400"/>
+      <br>Item Display
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/c6bec141-efb4-4550-b7b3-6f93ec170290" alt="Glass Case Display" width="400"/>
+      <br>Glass Case Display
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/1af00832-3128-44c1-8e7c-f01d44a23f47" alt="Large Item Display" width="400"/>
+      <br>Large Item Display
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/58c3d422-75ba-4c52-b4c3-edcb74f8285f" alt="Item Frame Display" width="400"/>
+      <br>Item Frame Display
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/a4a7ca82-ce55-4dce-83b5-7dcce401b329" alt="No Display" width="400"/>
+      <br>No Display
+    </td>
+  </tr>
+</table>
+
+
+
+
+
 
 
 ## How it works
