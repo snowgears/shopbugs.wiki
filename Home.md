@@ -1,4 +1,6 @@
-# **Shop Paper/Spigot Plugin**
+
+![520ef725efdc8caad836d0370a17d58ce8ee99b2](https://github.com/user-attachments/assets/075aaff3-2328-4672-89af-32bc86ec3fcd)
+
 
 ## Overview
 
@@ -7,29 +9,26 @@ The Shop plugin allows players to quickly create shops to buy, sell, and barter 
 <table>
   <tr>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/d5e30e2b-b0d2-4b4f-93fc-1f5d2a37f912" alt="Buy Shop" width="400"/>
+      <img src="https://github.com/user-attachments/assets/1fe15aee-b29f-47ef-b13d-79e493aef08c" alt="Buy Shop" width="400"/>
       <br>Buy Shop
     </td>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/1e83d857-3577-48bb-a929-2888f45145a8" alt="Sell Shop" width="400"/>
+      <img src="https://github.com/user-attachments/assets/ef525ef0-5452-43dd-93f9-2ee2368127d8" alt="Sell Shop" width="400"/>
       <br>Sell Shop
     </td>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/b909d884-31bb-42ae-a6e0-fe88e8f15995" alt="Combo Shop" width="400"/>
+      <img src="https://github.com/user-attachments/assets/dfa4cad8-1da7-4523-9912-77650efc3b8e" alt="Combo Shop" width="400"/>
       <br>Combo Shop
     </td>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/cba52606-f327-4f4f-9761-76aa6728aa72" alt="Barter Shop" width="400"/>
+      <img src="https://github.com/user-attachments/assets/8617a81c-2902-4417-aeac-ad69024c755d" alt="Barter Shop" width="400"/>
       <br>Barter Shop
     </td>
   </tr>
 </table>
 
-<img src="https://github.com/user-attachments/assets/4a949cd7-e63f-4c4a-bb5c-b85c8e3f6551" alt="Gamble Shop" width="75%"/>
+<img src="https://github.com/user-attachments/assets/4a949cd7-e63f-4c4a-bb5c-b85c8e3f6551" alt="Gamble Shop" width="50%"/>
 
 
 ## How it works
-
-
-
 
