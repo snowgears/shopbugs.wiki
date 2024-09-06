@@ -1,10 +1,8 @@
-
 ![520ef725efdc8caad836d0370a17d58ce8ee99b2](https://github.com/user-attachments/assets/075aaff3-2328-4672-89af-32bc86ec3fcd)
 
+<p align="center">Allows players to quickly create shops to buy, sell, barter, or gamble items seamlessly!</p>
 
-## Overview
-
-The Shop plugin allows players to quickly create shops to buy, sell, and barter items with each other seamlessly. Shop admins can also create gamble shops to allow players to spend currency to gamble for items! By focusing on ease of use, players of any skill level can create in-game shops in a way that feels like a native feature.
+<p align="center">By focusing on ease of use, players of any skill level can create in-game shops in a way that feels like a native feature.</p>
 
 <table>
   <tr>
