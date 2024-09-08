@@ -31,6 +31,28 @@
   <br/>
 </div>
 
+## Features
+Change * currency to a custom item, virtual currency (Vault), or experience points seamlessly.
+* Create shops in multiple ways. Either fill out a sign or hit a chest with an item and fill out info in chat (both configurable)
+* Fully customizable.
+* No commands required.
+* No permissions required. (But are supported)
+* Easily handles items with custom display names, descriptions, and enchantments. (and custom player heads)
+* All shop displays use client side packets so there is no lag on the server or chances of duping the items
+* Full logging support for MySQL and MariaDB
+* Create admin shops that don't need to be stocked
+* All sign text is translatable and customizable. (along with text colors)
+* All chat messages are translatable and customizable. (along with text colors)
+* Control what types of shops individual players are able to create and use.
+* Control the amount of shops individual players are able to create and use
+* Blacklist certain worlds from having shops created in them.
+* Ability to set an optional price players must pay to create and/or destroy shops
+* Integrates with WorldGuard, Towny, AdvancedRegionMarket, and more!
+* Integrates with DynMap to [show shops on the map](https://proxy.spigotmc.org/03ee898c967e8983196a73b85a3a267226dc3e04?url=https%3A%2F%2Fi.imgur.com%2FbkzTlOz.png)
+* Integrates with BlueMap to [show shops on the map](https://user-images.githubusercontent.com/4141199/194400062-2dbdbad4-a2c5-4097-b1fd-9ab0b3d1a801.png)
+* Works with chests, barrels, shulker boxes, even ender chests!
+* Plug and Play.
+
 ## Display Types
 <table>
   <tr>
