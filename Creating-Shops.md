@@ -1,12 +1,11 @@
-# Creating Shops
-
 There are multiple ways you can create a shop! You can alter configuration to disable creation modes if desired.
 
 1. Shift+Punch a chest with your desired item in hand
 2. Shift+Punch with an empty hand, select item from creative menu
 3. Place a sign on a chest with your shop details, punch chest with desired item
 
-## Simple Create using item
+# Simple Create
+## Create using item
 
 1. Shift+Punch a chest with the item you want to buy/sell in your hand
 2. Enter the Shop type you are creating into chat and send it
@@ -20,7 +19,7 @@ creationMethod:
   hitChest: true # Allow shops to be created by punching the chest
 ```
 
-## Simple Create using Creative Selection
+## Create using Creative Selection
 
 1. Shift+Punch a chest with an empty hand
 2. Select the item you want to buy/sell from the creative menu and drop it outside the creative window
@@ -37,6 +36,7 @@ creationMethod:
 allowCreativeSelection: true # This will allow players to use the limited creative selection tool to choose shop items
 ```
 
+# Sign Create
 ## Create using a Sign & Item in hand
 
 1. Place a sign onto the chest/in front of it and enter the following details
