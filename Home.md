@@ -33,7 +33,7 @@
 
 ## Features
 Change * currency to a custom item, virtual currency (Vault), or experience points seamlessly.
-* Create shops in multiple ways. Either fill out a sign or hit a chest with an item and fill out info in chat (both configurable)
+* [Create shops in multiple ways. Either fill out a sign or hit a chest with an item and fill out info in chat (both configurable)](https://github.com/snowgears/shopbugs/wiki/Creating-Shops)
 * Fully customizable.
 * No commands required.
 * No permissions required. (But are supported)
