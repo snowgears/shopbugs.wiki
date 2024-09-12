@@ -19,7 +19,7 @@ actionMappings:
 
 **Available Action Types**
 ```
-NONE
+NONE (disables the action)
 
 LEFT_CLICK_SIGN
 SHIFT_LEFT_CLICK_SIGN
