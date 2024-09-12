@@ -31,7 +31,7 @@
     * inverseComboShops
     * itemList
     * worldBlacklist
-    * actionMappings
+    * [actionMappings](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#action-mappings)
     * destroyShopRequiresSneak
 * **Integrations**
     * hookWorldGuard
