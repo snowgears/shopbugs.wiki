@@ -5,7 +5,7 @@
 ## Action Mappings
 If you would like to change the way players interact with shops, you can modify the controls by changing the values inside of `actionMappings`. If you would like to disable any of these actions, just set it to `NONE` and players will be unable to perform that action.
 
-```
+```yaml
 actionMappings:
   transactWithShop: 'RIGHT_CLICK_SIGN'
   transactWithShopFullStack: 'SHIFT_RIGHT_CLICK_SIGN'
