@@ -1,6 +1,6 @@
 **`config.yml`**
 * **Economy**
-    * currency
+    * [currency](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#currency)
     * creationCost
     * destructionCost
     * teleportCost
