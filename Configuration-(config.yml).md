@@ -3,7 +3,7 @@
 # General Settings
 
 ## Action Mappings
-If you would like to change the way players interact with shops, you can modify the controls by changing the values inside of `actionMappings`. If you would like to disable any of these actions, just set it to `NONE` and players will be unable to perform that action.
+If you would like to change the way players interact with shops, you can modify the controls by changing the values inside of `actionMappings`.
 
 ```yaml
 actionMappings:
@@ -16,6 +16,8 @@ actionMappings:
 - `transactWithShopFullStack`: Purchase (or sell) 64 items from the shop (buy/sell a full stack)
 - `viewShopDetails`: See the details about the shop owner, stock, and more in chat
 - `cycleShopDisplay`: Cycle the "display" type that appears above the shop
+
+If you would like to disable any of these actions, just set it to `NONE` and players will be unable to perform that action.
 
 **Available Action Types**
 ```
