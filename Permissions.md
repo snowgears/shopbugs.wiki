@@ -17,6 +17,9 @@ permissions:
     shop.use.barter:
         description: Allows player to use barter shops.
         default: op
+    shop.use.combo:
+        description: Allows player to use combo buy/sell shops.
+        default: op
     shop.use.gamble:
         description: Allows player to use gambling shops.
         default: op
