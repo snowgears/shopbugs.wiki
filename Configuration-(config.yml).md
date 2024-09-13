@@ -1,45 +1,45 @@
 **`config.yml`**
 * **Economy**
     * [currency](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#currency)
-    * creationCost
-    * destructionCost
-    * teleportCost
-    * teleportCooldown
-    * returnCreationCost
-    * allowPartialSales
-* **Display**
-    * displayType
-    * displayNameTags
-    * displayCycle
-    * forceDisplayToNoneIfBlocked
-    * displayLightLevel
-    * setGlowingItemFrame
-    * setGlowingSignText
-    * priceSuffixes
+    * [creationCost](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#creationCost)
+    * [destructionCost](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#destructionCost)
+    * [teleportCost](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#teleportCost)
+    * [teleportCooldown](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#teleportCooldown)
+    * [returnCreationCost](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#returnCreationCost)
+    * [allowPartialSales](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#allowPartialSales)
+    * [**Display**](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#Display)
+    * [displayType](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#displayType)
+    * [displayNameTags](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#currency)
+    * [displayCycle](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#displayNameTags)
+    * [forceDisplayToNoneIfBlocked](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#forceDisplayToNoneIfBlocked)
+    * [displayLightLevel](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#displayLightLevel)
+    * [setGlowingItemFrame](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#setGlowingItemFrame)
+    * [setGlowingSignText](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#setGlowingSignText)
+    * [priceSuffixes](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#priceSuffixes)
 * **General**
-    * usePermissions
-    * checkUpdates
-    * enableGUI
-    * commandAlias
-    * enabledContainers
-    * creationMethod
-    * checkItemDurability
-    * allowCreativeSelection
-    * deletePlayerShopsAfterXHoursOffline
-    * playSounds
-    * playEffects
-    * inverseComboShops
-    * itemList
-    * worldBlacklist
+    * [usePermissions](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#usePermissions)
+    * [checkUpdates](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#checkUpdates)
+    * [enableGUI](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#enableGUI)
+    * [commandAlias](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#commandAlias)
+    * [enabledContainers](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#enabledContainers)
+    * [creationMethod](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#creationMethod)
+    * [checkItemDurability](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#checkItemDurability)
+    * [allowCreativeSelection](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#allowCreativeSelection)
+    * [deletePlayerShopsAfterXHoursOffline](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#deletePlayerShopsAfterXHoursOffline)
+    * [playSounds](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#playSounds)
+    * [playEffects](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#playEffects)
+    * [inverseComboShops](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#inverseComboShops)
+    * [itemList](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#itemList)
+    * [worldBlacklist](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#worldBlacklist)
     * [actionMappings](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#action-mappings)
-    * destroyShopRequiresSneak
+    * [destroyShopRequiresSneak](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#destroyShopRequiresSneak)
 * **Integrations**
-    * hookWorldGuard
-    * hookTowny
-    * dynmap-marker
-    * bluemap-marker
-* **Shop Purchase Database Logging** 
-    * logging
+    * [hookWorldGuard](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#Integrations)
+    * [hookTowny](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#hookWorldGuard)
+    * [dynmap-marker](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#dynmap-marker)
+    * [bluemap-marker](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#bluemap-marker)
+* **Shop Purchase Database Logging**
+    * [logging](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#logging)
 
 # Economy Settings
 ## Currency
