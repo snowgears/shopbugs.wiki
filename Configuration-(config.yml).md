@@ -7,7 +7,7 @@
     * [teleportCooldown](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#teleportCooldown)
     * [returnCreationCost](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#returnCreationCost)
     * [allowPartialSales](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#allowPartialSales)
-    * [**Display**](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#Display)
+* **Display**
     * [displayType](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#displayType)
     * [displayNameTags](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#currency)
     * [displayCycle](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#displayNameTags)
@@ -96,6 +96,60 @@ Should the player be refunded the creation cost when they destroy their own shop
 ```yaml
 returnCreationCost: false
 ```
+
+## allowPartialSales
+This allows shops to sell partial stacks for a calculated partial rate if the shop is low on stock, or if the player only has partial funds. By default only the defined amount/price is allowed for a transaction, to allow partial sales you must changes this to `true`
+```yaml
+allowPartialSales: false
+```
+
+Because calculated partial rates might be a fraction, sometimes the partial rate needs to be rounded. In order to be consistent and fair in transactions, when rounding has to happen, the item seller gets preference.
+* The "seller" of the item being bought/sold will be given the preference and have the price being paid to them rounded up.
+* The "buyer" of the item will have the amount of items they are able to purchase rounded down, so that they do not get an extra "free item". **(See examples 2 & 3 below)**
+
+**Example 1**
+
+(Sell Shop) Sells 64 obsidian for 4 diamonds
+
+* Player only has 3 diamonds in their inventory
+* Shop has 2 stacks of obsidian for sale
+* Player attempts a purchse but does not have enough funds
+* Calculated cost 1 diamond per 16 obsidian
+* Player purchases 48 obsidian for 3 diamonds
+
+**Example 2**
+
+(Sell Shop) Sells 32 Golden Apples for 10 diamonds
+
+* Player has 10 diamonds in their inventory
+* Shop only has 25 Golden Apples left
+* Player attempts a purchase but the Shop does not have enough items
+* Simplified Cost Calculations:
+```
+itemsPerCurrency: 3.2
+itemsBeingBought (NO ROUNDING): 22.4 # Item Seller (Shop) gets Preference, round down
+itemsBeingBought (ROUND DOWN): 22
+priceBeingPaid (NO ROUNDING): 6.875 # Item Seller (Shop) gets Preference, round up
+priceBeingPaid (ROUND UP): 7.0
+```
+* Player purchases 22 Golden Apples for 7 diamonds
+
+**Example 3**
+
+(Buy Shop) Buys 64 Shulker Shells for 10 diamonds
+
+* Player only has 57 Shulker Shells in their inventory
+* Shop has 64 diamonds left
+* Player attempts to sell their items but the Player does not have enough items
+* Simplified Cost Calculations:
+```
+itemsPerCurrency: 6.4
+itemsBeingBought (NO ROUNDING): 51.2
+itemsBeingBought (ROUND DOWN): 51     # Item Seller (Player) gets Preference, round down
+priceBeingPaid (NO ROUNDING): 7.96875
+priceBeingPaid (ROUND UP): 8          # Item Seller (Player) gets Preference, round up
+```
+* Player sells 51 Shulker Shells for 8 diamonds
 
 # General Settings
 
