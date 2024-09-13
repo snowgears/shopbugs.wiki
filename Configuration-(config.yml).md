@@ -64,7 +64,38 @@ This is the name of the currency that shows up on signs.
 
 **format**
 
-This is the order in which prices are displayed. For example, if you are using ITEM with Emeralds as the currency, `[price] [name]` would show `5 Emerald(s`. If you are using `VAULT`, this would show `5 $`, so setting this as `[name][price]` would show `$5`.
+This is the order in which prices are displayed. 
+* For example, if you are using `ITEM` as the currency and `Emerald(s)` as the `name`, then using the format `[price] [name]` would show `5 Emerald(s)`. 
+* If you are using `VAULT` and have your name set to `$`, this would by default show `5 $`, so you will need to change the format to something like `[name][price]` in order to show `$5`.
+
+## creationCost
+The amount of currency a player is charged to create a shop. By default there is no cost to create a shop, so if you would like to charge a fee, you can define it here.
+```yaml
+creationCost: 0
+```
+
+## destructionCost
+The amount of currency a player is charged to destroy a shop. By default there is no cost to destroy a shop. If you would like to require players to pay a fee to destroy their shop, you can define it here.
+```yaml
+destructionCost: 0
+```
+
+## teleportCost
+The amount of currency a player is charged to teleport to a shop (via the GUI)
+```yaml
+teleportCost: 0
+```
+
+## teleportCooldown
+The amount of time (in seconds) a player must wait between shop teleports
+```yaml
+teleportCooldown: 0
+```
+## returnCreationCost
+Should the player be refunded the creation cost when they destroy their own shop. By default players are not refunded their cost to create the shop. If you would like to refund players the creation cost, you can set this to true. This will either drop the item on the chest location if using `ITEM` currency, or deposit virtual funds if using `VAULT` currency.
+```yaml
+returnCreationCost: false
+```
 
 # General Settings
 
@@ -86,8 +117,8 @@ actionMappings:
 If you would like to disable any of these actions, just set it to `NONE` and players will be unable to perform that action.
 
 **Available Action Types**
-```
-NONE (disables the action)
+```yaml
+NONE # (disables the action)
 
 LEFT_CLICK_SIGN
 SHIFT_LEFT_CLICK_SIGN
