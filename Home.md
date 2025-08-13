@@ -80,10 +80,3 @@ Change * currency to a custom item, virtual currency (Vault), or experience poin
 </table>
 
 
-
-
-
-
-
-## How it works
-
